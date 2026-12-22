@@ -7,7 +7,7 @@
 
 Building software. Exploring intelligent systems.
 
-[GitHub](https://github.com/Harshitaharshi20) · [LinkedIn](https://www.linkedin.com/in/d-harshita-dev/) · [Email](mailto:d.harshita.dev@gmail.com)
+[3D Portfolio](https://harshitaharshi20.github.io/) · [GitHub](https://github.com/Harshitaharshi20) · [LinkedIn](https://www.linkedin.com/in/d-harshita-dev/) · [Email](mailto:d.harshita.dev@gmail.com)
 
 </div>
 
