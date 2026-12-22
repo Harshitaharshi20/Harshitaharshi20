@@ -1,7 +1,7 @@
  <div align="center">
 
 <!-- 01. INTRODUCTION -->
-<img src="assets/intro.svg?v=1" width="100%" alt="D Harshita | Software Engineer and Applied AI Engineer"/>
+<a href="https://harshitaharshi20.github.io/"><img src="assets/harshita-portfolio-banner.png" width="100%" alt="D Harshita, Software Engineer — Explore my 3D portfolio" /></a>
 
 **Software Engineer | Applied AI Engineer**
 
